@@ -1,0 +1,6 @@
+{
+  "name": "Abu Bakar Hub",
+  "description": "Responsive Year 1 primary classroom hub for 1 Saidina Abu Bakar, SK Mela, Lipis (2027) uniting star rewards, English & class tasks, parent feedback, and class feed.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
